@@ -32,6 +32,6 @@ Conteúdo: CC BY 4.0 · ARCKHÉ AI, conteúdo aberto e gratuito.
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/cursos/387-do-prompt-ao-papel-gerencie-a-ia-como-alguem-da-equipe/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/)
