@@ -1,10 +1,10 @@
-[![arckhe-do-prompt-ao-papel-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/)
+[![arckhe-do-prompt-ao-papel-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/guia/)
 
 # Do prompt ao papel
 
 Curso aberto e gratuito do ARCKHÉ AI, em 8 aulas (formato ARCKHÉ AI Learning v7.2), em português, inglês e espanhol.
 
-**https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/** · [English](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/en/) · [Español](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/es/)
+**https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/guia/** · [English](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/guia/es/)
 
 Primeiro a gente escrevia o pedido palavra por palavra (engenharia de prompt). Depois aprendeu a dar contexto (engenharia de contexto). Agora a IA trabalha como alguém da equipe, e a habilidade que vale é gerenciar (engenharia de papel).
 
@@ -32,6 +32,6 @@ Conteúdo: CC BY 4.0 · ARCKHÉ AI, conteúdo aberto e gratuito.
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/guia/)
